@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="converter">
+            <div class="heading">
+                <p class="eyebrow">Live exchange rates</p>
+                <h1>Currency Converter</h1>
+            </div>
+
+            <form id="converter-form">
+                <label class="field amount-field">
+                    <span>Amount</span>
+                    <input id="amount" type="number" value="100" min="0" step="0.01">
+                </label>
+
+                <div class="currency-row">
+                    <label class="field">
+                        <span>From</span>
+                        <div class="select-container">
+                            <img id="from-flag" src="https://flagcdn.com/48x36/us.png" alt="">
+                            <select id="from-currency"></select>
+                        </div>
+                    </label>
+
+                    <button id="swap-btn" class="swap-btn" type="button">↔</button>
+
+                    <label class="field">
+                        <span>To</span>
+                        <div class="select-container">
+                            <img id="to-flag" src="https://flagcdn.com/48x36/in.png" alt="">
+                            <select id="to-currency"></select>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="quick-row">
+                    <button type="button" data-amount="1">1</button>
+                    <button type="button" data-amount="10">10</button>
+                    <button type="button" data-amount="100">100</button>
+                    <button type="button" data-amount="1000">1,000</button>
+                </div>
+
+                <div class="result-panel">
+                    <p id="rate-text">Choose currencies and convert.</p>
+                    <strong id="result-text">--</strong>
+                    <small id="updated-text">Rates load when you convert.</small>
+                </div>
+
+                <button class="primary-btn" type="submit">Get Exchange Rate</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="codes.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
